@@ -1,0 +1,49 @@
+settings:
+  # cooldown for using a bottle
+  cooldown: true
+  cooldownInMillies: 100
+
+  formattedBottles: true
+  # the 2 options are: , or .
+  format: ","
+
+  # color codes are supported!
+  bottleName: "&5Experience bottle"
+  Min_Exp: 10
+  Min_Lvl: 2
+  Max_Lvl: 99999
+
+  normalSoundEffect: true
+  soundEffectNormalType: ENTITY_PLAYER_LEVELUP
+
+  rareSoundEffect: true
+  # this is an example of level 250 in exp
+  rareBottleMinimumExp: 242845
+
+  # Note that all chars are uppercase!
+  soundEffectRareType: UI_TOAST_CHALLENGE_COMPLETE
+
+  particleEffect: true
+  particleEffectType: HAPPY_VILLAGER
+
+  disableAnvilOnBottles: true
+
+  ownerBottle: true
+  # placeholders supported!
+  ownerBottleLore: "&7Made by %player%"
+
+messages:
+  # color codes are supported!
+  anvilDisabledMessage: "&cYou cannot enchant this item!"
+  usingBottleMessage: "&aYou have received &e%exp_amount% &aXP from the experience bottle."
+  invalidUsageMessage: "cInvalid input! Use <number>l, 'all', or a specific XP amount."
+  commandNotFoundMessage: "&cCommand not found!"
+  LessExpMessage: "&cYou can't make bottles with less than &e%exp_amount% XP!"
+  BetweenMessage: "&cLevel must be between &e%min_lvl% &cand &e%max_lvl%!"
+  notEnoughExpMessage: "&cYou don't have enough XP to make this bottle!"
+  notEnoughLvlMessage: "&cYou don't have enough levels to make this bottle!"
+
+permissions:
+  ADMIN_PERMISSION: "Expbottle.Admin"
+  FORCE_PERMISSION: "ExpBottle.Force"
+
